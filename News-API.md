@@ -148,7 +148,7 @@ User can create, update, and delete news. One news can contains multiple topics 
 }
 ```
 ## Get News by Status
-`GET /news/status/{topic}`
+`GET /news/status/{status}`
 
 ### Request Type
 
